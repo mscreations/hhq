@@ -207,6 +207,7 @@ ingress:
 # Gateway API HTTPRoute. Independent of ingress above.
 httpRoute:
   enabled: false
+  annotations: {}
   parentRefs: []
   # e.g.
   # parentRefs:

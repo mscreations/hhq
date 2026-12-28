@@ -199,6 +199,7 @@ ingress:
 
 httpRoute:
   enabled: true
+  annotations: {}   # optional, added to the HTTPRoute's metadata
   parentRefs:
     - name: my-gateway
       namespace: gateway-system
